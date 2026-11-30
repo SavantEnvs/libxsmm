@@ -1,0 +1,6 @@
+project: savantenvs/libxsmm
+target: meltw
+cmds:
+  - cmd: /mayhem/meltw_fuzzer @@
+    afl: true
+    timeout: 10

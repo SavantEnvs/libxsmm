@@ -1,0 +1,6 @@
+project: savantenvs/libxsmm
+target: fsspmdm
+cmds:
+  - cmd: /mayhem/fsspmdm_fuzzer @@
+    afl: true
+    timeout: 10

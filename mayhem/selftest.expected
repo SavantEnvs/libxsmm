@@ -1,0 +1,8 @@
+gemm jit 386.0 316.0 4304.0
+unary_x2 jit 16.0 1496.0
+binary_add jit 17.0 272.0
+meqn jit 17.0 2312.0
+meqn_bad_reduce null
+stristr 1 0
+strimatch 2
+hash 4158634999

@@ -1,0 +1,6 @@
+project: savantenvs/libxsmm
+target: packed
+cmds:
+  - cmd: /mayhem/packed_fuzzer @@
+    afl: true
+    timeout: 10

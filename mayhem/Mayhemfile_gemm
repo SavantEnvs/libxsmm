@@ -1,0 +1,6 @@
+project: savantenvs/libxsmm
+target: gemm
+cmds:
+  - cmd: /mayhem/gemm_fuzzer @@
+    afl: true
+    timeout: 10

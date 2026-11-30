@@ -1,0 +1,6 @@
+project: savantenvs/libxsmm
+target: memutil
+cmds:
+  - cmd: /mayhem/memutil_fuzzer
+    libfuzzer: true
+    timeout: 5
